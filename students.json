@@ -1,0 +1,14 @@
+{
+  "students": [
+    {
+      "id": "2a12",
+      "age": 18,
+      "course": " IT",
+      "skills": [
+        "нічого не робити"
+      ],
+      "email": "romanpoluga2@gmail.com",
+      "isEnrolled": false
+    }
+  ]
+}
